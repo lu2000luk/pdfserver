@@ -1,0 +1,14 @@
+[package]
+name = "pdf"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+base64 = "0.22"
+html-to-markdown-rs = "2.24.5"
+markdownify = "0.2.1"
+pulldown-cmark = "0.12"
+regex = "1.12.3"
+reqwest = "0.13.2"
+rocket = "0.5.1"
+unpdf = "0.1.6"
